@@ -1,0 +1,10 @@
+reset;
+model modelo2   .mod;
+data dados.dat;
+
+option solver highs;
+
+solve;
+
+display x;
+display y;
