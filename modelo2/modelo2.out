@@ -1,0 +1,70 @@
+Problem:    modelo2
+Rows:       26
+Columns:    20 (16 integer, 16 binary)
+Non-zeros:  84
+Status:     INTEGER OPTIMAL
+Objective:  TotalSaving = 13 (MAXimum)
+
+   No.   Row name        Activity     Lower bound   Upper bound
+------ ------------    ------------- ------------- -------------
+     1 TotalSaving                13                             
+     2 R1                          3             3             = 
+     3 R2[1]                       1             1             = 
+     4 R2[2]                       1             1             = 
+     5 R2[3]                       1             1             = 
+     6 R2[4]                       1             1             = 
+     7 R3[1]                       0                           1 
+     8 R3[2]                       0                           1 
+     9 R3[3]                       1                           1 
+    10 R3[4]                       0                           1 
+    11 R4[1,2]                    20                          50 
+    12 R4[1,3]                    25                          50 
+    13 R4[1,4]                    10                          50 
+    14 R4[2,1]                   -20                          50 
+    15 R4[2,3]                     5                          50 
+    16 R4[2,4]                   -10                          50 
+    17 R4[3,1]                    50                          50 
+    18 R4[3,2]                    -5                          50 
+    19 R4[3,4]                   -15                          50 
+    20 R4[4,1]                   -10                          50 
+    21 R4[4,2]                    10                          50 
+    22 R4[4,3]                    15                          50 
+    23 R5[1]                      40            25            50 
+    24 R5[2]                      20            20            50 
+    25 R5[3]                      15            15            50 
+    26 R5[4]                      30            30            50 
+
+   No. Column name       Activity     Lower bound   Upper bound
+------ ------------    ------------- ------------- -------------
+     1 x[1,2]       *              0             0             1 
+     2 x[1,3]       *              0             0             1 
+     3 x[1,4]       *              0             0             1 
+     4 x[2,1]       *              0             0             1 
+     5 x[2,3]       *              0             0             1 
+     6 x[2,4]       *              0             0             1 
+     7 x[3,1]       *              1             0             1 
+     8 x[3,2]       *              0             0             1 
+     9 x[3,4]       *              0             0             1 
+    10 x[4,1]       *              0             0             1 
+    11 x[4,2]       *              0             0             1 
+    12 x[4,3]       *              0             0             1 
+    13 x[0,1]       *              0             0             1 
+    14 x[0,2]       *              1             0             1 
+    15 x[0,3]       *              1             0             1 
+    16 x[0,4]       *              1             0             1 
+    17 y[1]                       40             0               
+    18 y[2]                       20             0               
+    19 y[3]                       15             0               
+    20 y[4]                       30             0               
+
+Integer feasibility conditions:
+
+KKT.PE: max.abs.err = 0.00e+00 on row 0
+        max.rel.err = 0.00e+00 on row 0
+        High quality
+
+KKT.PB: max.abs.err = 0.00e+00 on row 0
+        max.rel.err = 0.00e+00 on row 0
+        High quality
+
+End of output
